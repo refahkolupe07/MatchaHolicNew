@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaKita - Masuk &amp; Daftar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="box nav-wrap">
+      <a href="index.html" class="logo">RasaKita</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">&#9776;</button>
+      <nav class="menu" id="navMenu">
+        <a href="index.html" class="link">Beranda</a>
+        <a href="menu.html" class="link">Menu</a>
+        <a href="kontak.html" class="link">Kontak</a>
+        <div class="nav-akun" id="navAkun"></div>
+        <a href="menu.html#menu" class="tombol-utama">Pesan Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="produk">
+    <div class="box auth-wrap">
+
+      <section class="auth-kartu">
+        <h1 class="auth-judul" id="judulAuth">Masuk ke RasaKita</h1>
+        <p class="auth-sub">Pesan menu favorit sebagai pembeli, atau kelola toko sebagai penjual.</p>
+
+        <div class="auth-tabs" role="tablist" aria-label="Pilih masuk atau daftar">
+          <button class="auth-tab aktif" type="button" data-tab="masuk" role="tab">Masuk</button>
+          <button class="auth-tab" type="button" data-tab="daftar" role="tab">Daftar</button>
+        </div>
+
+        <!-- Form masuk -->
+        <form id="formLogin" class="auth-form" novalidate>
+          <div class="form-baris">
+            <label class="form-label" for="loginEmail">Email</label>
+            <input class="form-input" type="email" id="loginEmail" placeholder="nama@email.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="loginPassword">Password</label>
+            <input class="form-input" type="password" id="loginPassword" placeholder="Minimal 6 karakter" autocomplete="current-password" required>
+          </div>
+
+          <p class="auth-pesan" id="pesanLogin" role="alert"></p>
+
+          <button class="tombol-hitam auth-tombol" type="submit">Masuk</button>
+
+          <button class="auth-demo" type="button" data-demo="pembeli">Isi akun demo pembeli</button>
+          <button class="auth-demo" type="button" data-demo="penjual">Isi akun demo penjual</button>
+        </form>
+
+        <!-- Form daftar -->
+        <form id="formDaftar" class="auth-form sembunyi" novalidate>
+          <div class="form-baris">
+            <label class="form-label" for="daftarNama">Nama</label>
+            <input class="form-input" type="text" id="daftarNama" placeholder="Nama lengkap" autocomplete="name" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="daftarEmail">Email</label>
+            <input class="form-input" type="email" id="daftarEmail" placeholder="nama@email.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="daftarPassword">Password</label>
+            <input class="form-input" type="password" id="daftarPassword" placeholder="Minimal 6 karakter" autocomplete="new-password" required>
+          </div>
+
+          <div class="form-baris">
+            <span class="form-label">Daftar sebagai</span>
+            <div class="peran-grid">
+              <label class="peran-opsi">
+                <input type="radio" name="peran" value="pembeli" checked>
+                <strong>Pembeli</strong>
+                <span>Pesan makanan dan lihat riwayat pesanan.</span>
+              </label>
+              <label class="peran-opsi">
+                <input type="radio" name="peran" value="penjual">
+                <strong>Penjual</strong>
+                <span>Atur profil toko, menu, dan pesanan masuk.</span>
+              </label>
+            </div>
+          </div>
+
+          <p class="auth-pesan" id="pesanDaftar" role="alert"></p>
+
+          <button class="tombol-hitam auth-tombol" type="submit">Buat Akun</button>
+        </form>
+      </section>
+
+      <aside class="auth-info">
+        <h2>Dua peran, satu toko</h2>
+
+        <div class="info-peran">
+          <h3>Pembeli</h3>
+          <p>Pilih menu, masukkan keranjang, isi alamat, lalu kirim pesanan. Riwayat pesanan tersimpan di akun Anda.</p>
+        </div>
+
+        <div class="info-peran">
+          <h3>Penjual</h3>
+          <p>Ubah nama toko, deskripsi, jam buka, dan kontak. Tambah atau hapus menu, lalu proses pesanan yang masuk.</p>
+        </div>
+
+        <p>Data akun disimpan di browser ini (localStorage). Cocok untuk demo, bukan transaksi produksi.</p>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="box">
+      <p><strong data-toko="nama">RasaKita</strong> &mdash; Camilan Matcha Hangat Setiap Hari</p>
+      <p>WhatsApp: <span data-toko="wa">0812-3456-7890</span> | Instagram: @rasakita.id</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="auth.js"></script>
+  <script src="halaman.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

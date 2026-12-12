@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaKita - Beranda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="box nav-wrap">
+      <a href="index.html" class="logo">MatchaHolic</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">&#9776;</button>
+      <nav class="menu" id="navMenu">
+        <a href="index.html" class="link aktif">Beranda</a>
+        <a href="menu.html" class="link">Menu</a>
+        <a href="kontak.html" class="link">Kontak</a>
+        <div class="nav-akun" id="navAkun"></div>
+        <a href="menu.html#menu" class="tombol-utama">Pesan Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Banner Promo -->
+  <section class="carousel">
+    <div class="slides" id="slides">
+      <div class="slide">
+        <img src="assets/banner/Banner Promo Donat Matcha.png" alt="Promo Spesial Donat Matcha">
+      </div>
+      <div class="slide">
+        <img src="assets/banner/Banner Promo Dumpling Cokelat Matcha.png" alt="Menu Baru Promo Dumpling Cokelat Matcha">
+      </div>
+      <div class="slide">
+        <img src="assets/banner/Banner Promo Pastri Panko Matcha.png" alt="Promo Hari Ini Pastri Panko Matcha">
+      </div>
+    </div>
+
+    <div class="dots" id="dots"></div>
+  </section>
+
+  <!-- Info Toko -->
+  <section class="toko-info">
+    <div class="box">
+      <div class="toko-panel">
+        <div>
+          <h2 data-toko="nama">MatchaHolic</h2>
+          <p data-toko="deskripsi">Camilan matcha hangat setiap hari. Dibuat dari matcha premium pilihan dengan resep rumahan yang lembut di lidah.</p>
+        </div>
+        <ul class="toko-meta">
+          <li>
+            <span>Jam buka</span>
+            <strong data-toko="jam">Setiap hari, 09.00 - 21.00</strong>
+          </li>
+          <li>
+            <span>WhatsApp</span>
+            <strong data-toko="wa">0812-3456-7890</strong>
+          </li>
+          <li>
+            <span>Alamat</span>
+            <strong data-toko="alamat">Jl. Matcha Raya No. 12, Bandung</strong>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Terlaris -->
+  <main id="menu" class="produk">
+    <div class="box">
+      <div class="kepala-bagian">
+        <h1 class="judul">Menu Terlaris</h1>
+        <p class="sub-judul">Pilihan favorit pelanggan RasaKita minggu ini.</p>
+      </div>
+
+      <div class="grid" id="gridTerlaris"></div>
+
+      <div class="aksi-tengah">
+        <a href="menu.html" class="tombol-hitam">Lihat Semua Menu</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="box">
+      <p><strong data-toko="nama">RasaKita</strong> &mdash; Camilan Matcha Hangat Setiap Hari</p>
+      <p>WhatsApp: <a href="#" data-toko-wa class="link-biru"><span data-toko="wa">0812-3456-7890</span></a> | Instagram: @rasakita.id</p>
+    </div>
+  </footer>
+
+  <!-- Detail Produk -->
+  <div class="popup sembunyi" id="popupProduk">
+    <div class="popup-isi">
+      <button class="popup-tutup" id="tutupPopup" type="button">Tutup</button>
+      <img src="" alt="" class="popup-foto" id="popupFoto">
+      <h3 id="popupNama"></h3>
+      <p id="popupDeskripsi"></p>
+      <div class="popup-bawah">
+        <button class="btn" type="button" id="popupPesan">Pesan</button>
+        <button class="btn-keranjang" type="button" id="popupKeranjang">Keranjang</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="auth.js"></script>
+  <script src="halaman.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

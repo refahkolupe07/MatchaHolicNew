@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaKita - Dashboard Penjual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-peran="penjual">
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="box nav-wrap">
+      <a href="index.html" class="logo">RasaKita</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">&#9776;</button>
+      <nav class="menu" id="navMenu">
+        <a href="index.html" class="link">Beranda</a>
+        <a href="menu.html" class="link">Menu</a>
+        <a href="kontak.html" class="link">Kontak</a>
+        <div class="nav-akun" id="navAkun"></div>
+        <a href="index.html" class="tombol-utama">Lihat Toko</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="produk">
+    <div class="box">
+
+      <div class="das-kepala">
+        <h1>Dashboard Penjual</h1>
+        <p>Kelola informasi <strong data-toko="nama">RasaKita</strong>, menu, dan pesanan masuk.</p>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-kartu">
+          <span>Total menu</span>
+          <strong id="statMenu">0</strong>
+        </div>
+        <div class="stat-kartu">
+          <span>Pesanan baru</span>
+          <strong id="statPesananBaru">0</strong>
+        </div>
+        <div class="stat-kartu">
+          <span>Pendapatan</span>
+          <strong id="statPendapatan">Rp 0</strong>
+        </div>
+      </div>
+
+      <div class="das-tabs" role="tablist" aria-label="Bagian dashboard">
+        <button class="das-tab aktif" type="button" data-panel="profil">Profil Toko</button>
+        <button class="das-tab" type="button" data-panel="menu">Menu</button>
+        <button class="das-tab" type="button" data-panel="pesanan">Pesanan</button>
+      </div>
+
+      <!-- Panel profil -->
+      <section class="das-panel" id="panelProfil">
+        <h2>Profil Toko</h2>
+
+        <form class="form-profil" id="formProfil" novalidate>
+          <div class="form-baris">
+            <label class="form-label" for="profilNama">Nama toko</label>
+            <input class="form-input" type="text" id="profilNama" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="profilWa">WhatsApp</label>
+            <input class="form-input" type="text" id="profilWa" placeholder="0812-3456-7890" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="profilJam">Jam buka</label>
+            <input class="form-input" type="text" id="profilJam" placeholder="Setiap hari, 09.00 - 21.00" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="profilAlamat">Alamat</label>
+            <input class="form-input" type="text" id="profilAlamat" placeholder="Jalan dan kota" required>
+          </div>
+
+          <div class="form-baris penuh">
+            <label class="form-label" for="profilDeskripsi">Deskripsi toko</label>
+            <textarea class="form-isi" id="profilDeskripsi" placeholder="Ceritakan toko Anda" required></textarea>
+          </div>
+
+          <div class="form-baris penuh">
+            <p class="auth-pesan" id="profilPesan" role="alert"></p>
+            <button class="tombol-hitam" type="submit">Simpan Profil</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Panel menu -->
+      <section class="das-panel sembunyi" id="panelMenu">
+        <h2>Tambah / Edit Menu</h2>
+
+        <form class="form-profil" id="formMenu" novalidate>
+          <input type="hidden" id="menuId">
+
+          <div class="form-baris">
+            <label class="form-label" for="menuNama">Nama menu</label>
+            <input class="form-input" type="text" id="menuNama" placeholder="Contoh: Matcha Latte" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="menuHarga">Harga (Rp)</label>
+            <input class="form-input" type="number" id="menuHarga" min="1000" step="500" placeholder="22000" required>
+          </div>
+
+          <div class="form-baris penuh">
+            <label class="form-label" for="menuDeskripsi">Deskripsi</label>
+            <textarea class="form-isi" id="menuDeskripsi" placeholder="Deskripsi singkat menu" required></textarea>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="menuGambar">Gambar menu</label>
+            <input class="form-input" type="file" id="menuGambar" accept="image/*">
+          </div>
+
+          <div class="form-baris">
+            <span class="form-label">Pratinjau</span>
+            <img class="gambar-preview" id="pratinjauGambar" alt="Pratinjau gambar menu">
+          </div>
+
+          <div class="form-baris penuh">
+            <p class="auth-pesan" id="menuPesan" role="alert"></p>
+            <div class="aksi-baris">
+              <button class="tombol-hitam" type="submit" id="tombolSimpanMenu">Tambah Menu</button>
+              <button class="tombol-kecil sembunyi" type="button" id="batalEdit">Batal Edit</button>
+            </div>
+          </div>
+        </form>
+
+        <div class="menu-admin-list" id="daftarMenuAdmin"></div>
+      </section>
+
+      <!-- Panel pesanan -->
+      <section class="das-panel sembunyi" id="panelPesanan">
+        <h2>Pesanan Masuk</h2>
+
+        <div class="pesanan-admin" id="daftarPesananAdmin"></div>
+
+        <div class="kotak-kosong sembunyi" id="pesananAdminKosong">
+          Belum ada pesanan masuk.
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="box">
+      <p><strong data-toko="nama">RasaKita</strong> &mdash; Camilan Matcha Hangat Setiap Hari</p>
+      <p>WhatsApp: <span data-toko="wa">0812-3456-7890</span> | Instagram: @rasakita.id</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="auth.js"></script>
+  <script src="halaman.js"></script>
+  <script src="toko.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

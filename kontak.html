@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaKita - Kontak</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="box nav-wrap">
+      <a href="index.html" class="logo">RasaKita</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">&#9776;</button>
+      <nav class="menu" id="navMenu">
+        <a href="index.html" class="link">Beranda</a>
+        <a href="menu.html" class="link">Menu</a>
+        <a href="kontak.html" class="link aktif">Kontak</a>
+        <div class="nav-akun" id="navAkun"></div>
+        <a href="menu.html#menu" class="tombol-utama">Pesan Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="produk">
+    <div class="box">
+      <h1 class="judul">Hubungi Kami</h1>
+
+      <!-- Bantuan cepat -->
+      <section class="kontak-panel">
+        <h2>Butuh bantuan cepat?</h2>
+        <p>Pesanan telat, salah menu, atau makanan tumpah? Tim kami siaga 24 jam lewat WhatsApp.</p>
+        <div class="kontak-aksi">
+          <a href="https://wa.me/6281234567890" class="tombol-hitam">Chat WhatsApp 24 Jam</a>
+          <a href="#faq" class="link-biru">Lihat Pusat Bantuan</a>
+        </div>
+      </section>
+
+      <!-- Segmentasi bantuan -->
+      <section class="kontak-bagian">
+        <h2 class="kontak-judul">Pilih Kebutuhan Anda</h2>
+        <div class="kontak-grid">
+
+          <div class="kontak-tile">
+            <h3>Pelanggan</h3>
+            <p>Komplain pesanan, pengembalian dana (refund), atau kendala aplikasi.</p>
+            <a href="https://wa.me/6281234567890" class="link-biru">Hubungi tim pelanggan</a>
+          </div>
+
+          <div class="kontak-tile">
+            <h3>Mitra Restoran / Merchant</h3>
+            <p>Pendaftaran restoran baru, kendala sistem kasir, atau pencairan dana.</p>
+            <a href="mailto:merchant@rasakita.id" class="link-biru">Hubungi tim merchant</a>
+          </div>
+
+          <div class="kontak-tile">
+            <h3>Mitra Kurir / Driver</h3>
+            <p>Pendaftaran kurir dan bantuan teknis di lapangan.</p>
+            <a href="mailto:kurir@rasakita.id" class="link-biru">Hubungi tim kurir</a>
+          </div>
+
+          <div class="kontak-tile">
+            <h3>Kerja Sama Bisnis &amp; Media</h3>
+            <p>Kolaborasi merek, promo korporat, atau pertanyaan pers.</p>
+            <a href="mailto:partner@rasakita.id" class="link-biru">Hubungi tim partnership</a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Formulir kontak -->
+      <section class="kontak-bagian">
+        <h2 class="kontak-judul">Kirim Pesan</h2>
+        <form class="kontak-form" id="formKontak">
+
+          <div class="form-baris">
+            <label class="form-label" for="nama">Nama</label>
+            <input class="form-input" type="text" id="nama" placeholder="Nama lengkap" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="email">Email</label>
+            <input class="form-input" type="email" id="email" placeholder="nama@email.com" required>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="topik">Topik</label>
+            <select class="form-pilih" id="topik">
+              <option>Masalah Pesanan</option>
+              <option>Pengembalian Dana</option>
+              <option>Daftar Jadi Mitra</option>
+              <option>Saran &amp; Kritik</option>
+              <option>Kerja Sama Bisnis</option>
+            </select>
+          </div>
+
+          <div class="form-baris">
+            <label class="form-label" for="nomorPesanan">Nomor Pesanan</label>
+            <input class="form-input" type="text" id="nomorPesanan" placeholder="Contoh: RK-00123">
+          </div>
+
+          <div class="form-baris penuh">
+            <label class="form-label" for="pesan">Pesan</label>
+            <textarea class="form-isi" id="pesan" placeholder="Tulis kendala atau pertanyaan Anda" required></textarea>
+          </div>
+
+          <div class="form-baris penuh">
+            <button class="tombol-hitam" type="submit">Kirim Pesan</button>
+          </div>
+
+        </form>
+      </section>
+
+      <!-- Kantor cabang -->
+      <section class="kontak-bagian">
+        <h2 class="kontak-judul">Kantor Operasional</h2>
+        <div class="kontak-kantor">
+
+          <div class="kantor-item">
+            <h3>Jakarta</h3>
+            <p>Jalan Contoh Raya No. 12, Jakarta Selatan</p>
+            <p>Senin - Sabtu, 08.00 - 20.00</p>
+            <a href="https://maps.google.com/?q=Jakarta+Selatan" class="link-biru">Buka di Google Maps</a>
+          </div>
+
+          <div class="kantor-item">
+            <h3>Bandung</h3>
+            <p>Jalan Contoh Baru No. 5, Bandung</p>
+            <p>Senin - Sabtu, 09.00 - 19.00</p>
+            <a href="https://maps.google.com/?q=Bandung" class="link-biru">Buka di Google Maps</a>
+          </div>
+
+          <div class="kantor-item">
+            <h3>Surabaya</h3>
+            <p>Jalan Contoh Timur No. 8, Surabaya</p>
+            <p>Senin - Sabtu, 09.00 - 19.00</p>
+            <a href="https://maps.google.com/?q=Surabaya" class="link-biru">Buka di Google Maps</a>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- FAQ per peran -->
+      <section id="faq" class="kontak-bagian">
+        <h2 class="kontak-judul">Pusat Bantuan</h2>
+
+        <div class="faq-kelompok">
+          <h3>Pembeli</h3>
+
+          <details class="faq-item">
+            <summary>Pesanan saya telat, apa yang harus dilakukan?</summary>
+            <p>Buka halaman pesanan lalu hubungi WhatsApp kami. Sertakan nomor pesanan agar tim bisa langsung melacak.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Bagaimana cara mengajukan pengembalian dana?</summary>
+            <p>Kirim nomor pesanan dan foto produk lewat WhatsApp atau formulir di atas dengan topik Pengembalian Dana.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Pesanan yang datang salah menu</summary>
+            <p>Laporkan dalam 30 menit setelah pesanan diterima. Tim akan menawarkan penggantian atau refund.</p>
+          </details>
+        </div>
+
+        <div class="faq-kelompok">
+          <h3>Mitra Restoran</h3>
+
+          <details class="faq-item">
+            <summary>Bagaimana cara mendaftar sebagai mitra?</summary>
+            <p>Kirim data restoran lewat email merchant@rasakita.id. Tim akan menghubungi Anda dalam 2 hari kerja.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Kapan pencairan dana dilakukan?</summary>
+            <p>Pencairan diproses setiap hari kerja. Hubungi tim merchant jika dana belum masuk dalam 3 hari kerja.</p>
+          </details>
+        </div>
+
+        <div class="faq-kelompok">
+          <h3>Mitra Kurir</h3>
+
+          <details class="faq-item">
+            <summary>Apa syarat untuk menjadi kurir?</summary>
+            <p>Punya kendaraan sendiri, SIM aktif, dan bersedia mengikuti pelatihan singkat dari tim kami.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Aplikasi kurir error di lapangan</summary>
+            <p>Hubungi tim kurir lewat email atau WhatsApp. Sertakan tangkapan layar dan lokasi terakhir.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- Media sosial -->
+      <section class="kontak-bagian">
+        <h2 class="kontak-judul">Media Sosial</h2>
+        <div class="sosial">
+          <a href="https://instagram.com/rasakita.id" class="link-biru">Instagram @rasakita.id</a>
+          <a href="https://tiktok.com/@rasakita.id" class="link-biru">TikTok @rasakita.id</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="box">
+      <p><strong data-toko="nama">RasaKita</strong> &mdash; Camilan Matcha Hangat Setiap Hari</p>
+      <p>WhatsApp: <a href="#" data-toko-wa class="link-biru"><span data-toko="wa">0812-3456-7890</span></a> | Instagram: @rasakita.id</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="auth.js"></script>
+  <script src="halaman.js"></script>
+  <script src="kontak.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaKita - Keranjang &amp; Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-peran="pembeli">
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="box nav-wrap">
+      <a href="index.html" class="logo">RasaKita</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">&#9776;</button>
+      <nav class="menu" id="navMenu">
+        <a href="index.html" class="link">Beranda</a>
+        <a href="menu.html" class="link">Menu</a>
+        <a href="kontak.html" class="link">Kontak</a>
+        <div class="nav-akun" id="navAkun"></div>
+        <a href="menu.html#menu" class="tombol-utama">Pesan Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="produk">
+    <div class="box">
+      <h1 class="judul">Keranjang &amp; Checkout</h1>
+
+      <div class="checkout-grid">
+
+        <!-- Keranjang -->
+        <section class="panel-clay">
+          <h2 class="panel-judul">Keranjang Anda</h2>
+
+          <div id="daftarKeranjang"></div>
+
+          <div class="kotak-kosong sembunyi" id="keranjangKosong">
+            Keranjang masih kosong. <a href="menu.html#menu" class="link-biru">Pilih menu dulu</a>.
+          </div>
+
+          <div class="ringkasan">
+            <span>Total</span>
+            <strong id="totalKeranjang">Rp 0</strong>
+          </div>
+        </section>
+
+        <!-- Form pesanan -->
+        <section class="panel-clay">
+          <h2 class="panel-judul">Data Pengiriman</h2>
+
+          <form id="formCheckout" novalidate>
+            <div class="form-baris">
+              <label class="form-label" for="namaPenerima">Nama penerima</label>
+              <input class="form-input" type="text" id="namaPenerima" placeholder="Nama lengkap" required>
+            </div>
+
+            <div class="form-baris">
+              <label class="form-label" for="alamat">Alamat pengiriman</label>
+              <textarea class="form-isi" id="alamat" placeholder="Jalan, nomor rumah, kelurahan, kota" required></textarea>
+            </div>
+
+            <div class="form-baris">
+              <label class="form-label" for="catatan">Catatan (opsional)</label>
+              <textarea class="form-isi" id="catatan" placeholder="Contoh: tanpa es, pedas sedang"></textarea>
+            </div>
+
+            <p class="auth-pesan" id="pesanCheckout" role="alert"></p>
+
+            <button class="tombol-hitam tombol-lebar" type="submit">Buat Pesanan</button>
+          </form>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="box">
+      <p><strong data-toko="nama">RasaKita</strong> &mdash; Camilan Matcha Hangat Setiap Hari</p>
+      <p>WhatsApp: <span data-toko="wa">0812-3456-7890</span> | Instagram: @rasakita.id</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="auth.js"></script>
+  <script src="halaman.js"></script>
+  <script src="pesanan.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

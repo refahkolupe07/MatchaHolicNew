@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RasaKita - Pesanan Saya</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-peran="pembeli">
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="box nav-wrap">
+      <a href="index.html" class="logo">RasaKita</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">&#9776;</button>
+      <nav class="menu" id="navMenu">
+        <a href="index.html" class="link">Beranda</a>
+        <a href="menu.html" class="link">Menu</a>
+        <a href="kontak.html" class="link">Kontak</a>
+        <div class="nav-akun" id="navAkun"></div>
+        <a href="menu.html#menu" class="tombol-utama">Pesan Sekarang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="produk">
+    <div class="box">
+      <h1 class="judul">Pesanan Saya</h1>
+
+      <div id="daftarPesanan" class="pesanan-grid"></div>
+
+      <div class="kotak-kosong sembunyi" id="pesananKosong">
+        Belum ada pesanan. <a href="menu.html#menu" class="link-biru">Mulai pesan sekarang</a>.
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="box">
+      <p><strong data-toko="nama">RasaKita</strong> &mdash; Camilan Matcha Hangat Setiap Hari</p>
+      <p>WhatsApp: <span data-toko="wa">0812-3456-7890</span> | Instagram: @rasakita.id</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="auth.js"></script>
+  <script src="halaman.js"></script>
+  <script src="pesanan.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
